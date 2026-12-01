@@ -1,0 +1,39 @@
+.btn-rgb {
+    display: inline-block;
+    padding: 12px 30px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 10px;
+
+    background: linear-gradient(
+        90deg,
+        #00ff00,
+        #ffff00,
+        #0066ff,
+        #00ff00
+    );
+
+    background-size: 300% 300%;
+    animation: rgb 3s linear infinite;
+
+    box-shadow:
+        0 0 10px #00ff00,
+        0 0 20px #ffff00,
+        0 0 30px #0066ff;
+}
+
+@keyframes rgb {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: 300% 50%;
+    }
+}
+
+.btn-rgb:hover {
+    color: white;
+    transform: scale(1.05);
+}
